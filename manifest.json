@@ -1,0 +1,28 @@
+{
+  "slug": "contract-renewal-indexer-uplift-automator",
+  "name": "Contract Renewal Indexer & Uplift Automator",
+  "platform": "hubspot",
+  "niche": "HubSpot App Marketplace • Revenue Operations (RevOps)",
+  "pitch_summary": "Automatically calculates contract price adjustments based on global inflation indices like CPI or IGP-M and updates renewal deals with the new ARR. It prevents revenue leakage by ensuring multi-year contracts are indexed accurately at the point of renewal.",
+  "price_display": "$149/mo",
+  "actions": [
+    "fetch_inflation_index_rate",
+    "calculate_indexed_uplift",
+    "update_renewal_deal_amount"
+  ],
+  "sample_payload": {
+    "original_deal_amount": 12500.0,
+    "inflation_index_source": "CPI-U",
+    "contract_start_date": "2023-11-01",
+    "renewal_anniversary_date": "2024-11-01",
+    "contractual_uplift_cap": 5.0,
+    "currency": "USD",
+    "apply_compounding": true
+  },
+  "scopes": [
+    "crm.objects.deals.read",
+    "crm.objects.deals.write",
+    "crm.objects.companies.read"
+  ],
+  "payment_url": "https://buy.stripe.com/14AeVf53X6y66G8cEr9N51K"
+}
